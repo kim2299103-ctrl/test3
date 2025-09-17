@@ -11,8 +11,7 @@
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            /* 갈등과 조화를 상징하는 추상적인 벡터 그래픽을 배경으로 사용 */
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='xMidYMid slice'%3E%3Cpath fill='none' stroke='rgba(59, 130, 246, 0.2)' stroke-width='2' d='M0 50 L100 50' /%3E%3Cpath fill='none' stroke='rgba(239, 68, 68, 0.2)' stroke-width='2' d='M50 0 L50 100' /%3E%3Cpath fill='none' stroke='rgba(255, 255, 255, 0.2)' stroke-width='2' d='M25 25 L75 75 M75 25 L25 75' /%3E%3Ccircle cx='50' cy='50' r='15' fill='rgba(255, 255, 255, 0.1)' stroke='rgba(255, 255, 255, 0.3)' stroke-width='1' /%3E%3C/svg%3E");
+            background-color: #f3f4f6; /* Tailwind's bg-gray-100 equivalent for a simple, clean background */
             background-size: cover;
             background-position: center;
             background-attachment: fixed;
